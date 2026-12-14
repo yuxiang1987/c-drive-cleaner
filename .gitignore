@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+_report/
+*.log
+*.tmp
+c-drive-report.json
+c-drive-report.html

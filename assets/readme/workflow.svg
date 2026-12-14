@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="320" viewBox="0 0 1200 320"
+     role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">c-drive-cleaner 四步安全工作流</title>
+  <desc id="wf-desc">四步闭环：1. 只读扫描出 HTML 报告；2. AI 解释风险并等用户选择类别；3. 默认 Dry-Run 预览待删前 10 项；4. 明确确认后才带 -Execute 执行并复核真实可用空间。</desc>
+
+  <rect width="1200" height="320" rx="18" fill="#0B1120"/>
+  <rect x="1" y="1" width="1198" height="318" rx="17" fill="none" stroke="#1E293B" stroke-width="2"/>
+
+  <text x="48" y="54" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="28" font-weight="700">四步安全工作流：大脑解释风险，脚本确定性执行</text>
+
+  <!-- Step 1 -->
+  <g transform="translate(48 86)">
+    <rect x="0" y="0" width="248" height="190" rx="14" fill="#111827" stroke="#38BDF8" stroke-width="1.5"/>
+    <text x="20" y="36" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">STEP 01</text>
+    <text x="20" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="22" font-weight="700">只读扫描出报告</text>
+    <text x="20" y="110" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">scan_c_drive.ps1</text>
+    <text x="20" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">无任何删除逻辑</text>
+    <text x="20" y="166" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">生成 HTML 体检单</text>
+  </g>
+
+  <path d="M 304 181 L 326 181" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 2 -->
+  <g transform="translate(334 86)">
+    <rect x="0" y="0" width="248" height="190" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="36" fill="#F59E0B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">STEP 02</text>
+    <text x="20" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="22" font-weight="700">分级解释与选类</text>
+    <text x="20" y="110" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">AI 翻译影响说明</text>
+    <text x="20" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">个人大文件只报不删</text>
+    <text x="20" y="166" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">等待用户挑选类别</text>
+  </g>
+
+  <path d="M 590 181 L 612 181" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 3 -->
+  <g transform="translate(620 86)">
+    <rect x="0" y="0" width="248" height="190" rx="14" fill="#111827" stroke="#22C55E" stroke-width="1.5"/>
+    <text x="20" y="36" fill="#22C55E" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">STEP 03</text>
+    <text x="20" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="22" font-weight="700">默认 Dry-Run 预览</text>
+    <text x="20" y="110" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">clean_c_drive.ps1</text>
+    <text x="20" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">不传 -Execute 不删</text>
+    <text x="20" y="166" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">展示待删前 10 项</text>
+  </g>
+
+  <path d="M 876 181 L 898 181" stroke="#475569" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Step 4 -->
+  <g transform="translate(906 86)">
+    <rect x="0" y="0" width="246" height="190" rx="14" fill="#111827" stroke="#334155" stroke-width="1.5"/>
+    <text x="20" y="36" fill="#38BDF8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="18" font-weight="700">STEP 04</text>
+    <text x="20" y="72" fill="#F8FAFC" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="22" font-weight="700">执行与真实复核</text>
+    <text x="20" y="110" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">仅接受白名单类别</text>
+    <text x="20" y="138" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">占用文件自动跳过</text>
+    <text x="20" y="166" fill="#CBD5E1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, PingFang SC, sans-serif" font-size="18">重读磁盘真实剩余量</text>
+  </g>
+</svg>
